@@ -74,9 +74,13 @@ margin, deterministic (L1 byte-for-byte), positive dev Net PnL.
 
 - Quota at start (23:08 WIB 5 Dec): `can_submit: true`, `entry_fee: null`,
   day cap 5 taken 0, hard limit 40 left.
-- Quota re-checked immediately before submit: (see below).
+- Quota re-checked immediately before submit (00:15 WIB 6 Dec / 17:15 UTC):
+  `can_submit: true`, `entry_fee: null`, entries_made 0, day left 5,
+  hard limit left 40. Deadline 22:06 UTC still ahead.
 - Repo: https://github.com/Sidik9991/makefun-two-dollars-replay
-- Commit: (see below)
+- Commit: `0952c8461f28e181c61a6c06b44fc83c8d631370` (verified: GitHub
+  ls-remote HEAD == local HEAD; repo public, About homepage = bounty page,
+  topics include `makefun`, description mentions make.fun).
 - Submission id / claim code / stage / checks: (filled in by the submitting
   session — this subagent's usage rows are written only when its run ends,
   so the top-level agent bundles and submits; see agent_id note below).
